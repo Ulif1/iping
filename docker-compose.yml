@@ -1,0 +1,12 @@
+services:
+  ip-reporter:
+    build: .
+    container_name: ip-reporter
+    restart: always
+    env_file:
+      - .env
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
